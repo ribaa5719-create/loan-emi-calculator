@@ -43,7 +43,7 @@ How to Run the Project
 
 1. Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/ribaa5719-create/loan-emi-calculator.git
 
 2. Open the project folder
 
